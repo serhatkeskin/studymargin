@@ -1,0 +1,31 @@
+# Studymargin
+
+> A ruled iPad notebook that answers in the margin. Write by hand, circle what you doubt, and an AI tutor explains it next to your work.
+
+This page is published by the people who make Studymargin.
+
+- Platform: iPadOS 17+
+- Price: Free to download
+- Developer: Serhat Keskin
+- Web: https://studymargin.serhatkeskin.com/
+- App Store: https://apps.apple.com/app/id6852422460
+- Official website: https://studymargin.serhatkeskin.com/
+
+## Why we think you will love it
+
+- Ask about one exact thing: Every task has its own frame. Ask for a check, a hint or the solution.
+- Courses on what you choose: Name a topic, or give a link to a video or web page, and the tutor writes lessons and exercises.
+- Works on your worksheets: Put a photo on the page and write on top of it.
+- Your files, no account: Boards are files in your iCloud Drive. No ads, no tracking.
+
+## Is it for you?
+
+- Made for: Adult learners who study several subjects by hand on an iPad, from motion and chemical equations to clear sentences.
+- Good to know: The tutor is for people aged 18 and over, needs the internet, and can be wrong, so check what matters. iPad only.
+
+## Questions
+
+- Is Studymargin free? Writing, boards and courses are free, with 10 tutor answers a day. Studymargin Pro removes the daily limit.
+- How is it different from Mathmargin? Studymargin is a ruled notebook for every subject. Mathmargin is squared paper made for maths.
+- Which AI does it use? Google Gemini. The app asks for permission before it sends any of your work.
+- Do I need an account? No. Your boards are files in your own iCloud Drive.
